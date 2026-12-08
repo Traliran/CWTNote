@@ -1,13 +1,44 @@
 # CWTNote
 
-CWTNote is a local-first Markdown note application for the Linux desktop. It is
-written in C with GTK 4 and libadwaita, keeps notes as plain `.md` files, and
-records every save in a local Git repository. No account, cloud service, or
-network connection is involved.
+Most note apps make you run Electron just to write Markdown. CWTNote is a
+local-first Markdown notes app and open-source Obsidian alternative for Linux:
+a native GNOME note-taking app built as a GTK4 libadwaita notes app, keeping
+notes as plain `.md` files. It is a Git-backed Markdown editor — every save
+becomes a local Git commit — with no account, cloud service, or network
+connection involved.
 
 **Current version:** 1.3.0
 
 ![CWTNote icon](data/icons/hicolor/scalable/apps/io.github.Traliran.CWTNote.svg)
+
+## Why not Obsidian / Joplin / Logseq?
+
+Obsidian, Joplin and Logseq all ship an Electron or WebView runtime — a bundled
+browser and hundreds of megabytes of RAM to edit files that are just text.
+CWTNote is native C11 + GTK4 + libadwaita: notes stay in ordinary `.md` files,
+history is plain Git, and the app starts instantly with a small footprint.
+
+## Key Features
+
+- Obsidian-style vault of folders and plain `.md` files — no proprietary
+  database.
+- Editable Live Preview, Reading view and Source Mode with GtkSourceView
+  highlighting.
+- `[[Wikilinks]]` with autocomplete, image/note embeds, and a backlinks panel.
+- Automatic local Git commit after every save, with per-note history and
+  one-click restore.
+- `cwtnote --fast` quick-note window, ideal for a global hotkey.
+
+## Quick Start
+
+```sh
+make
+./cwtnote
+```
+
+Optional: `sudo make install` (system-wide), then `cwtnote --fast` opens the
+quick-note window. Build dependencies are listed in
+[Requirements](#requirements) below.
 
 ## Features
 
