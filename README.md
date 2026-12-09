@@ -9,7 +9,7 @@ connection involved.
 
 **Current version:** 1.3.0
 
-![CWTNote icon](data/icons/hicolor/scalable/apps/io.github.Traliran.CWTNote.svg)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a29b5a0e-70b0-4653-a6e8-777b975815a2" />
 
 ## Why not Obsidian / Joplin / Logseq?
 
