@@ -9,7 +9,7 @@ connection involved.
 
 **Current version:** 1.3.0
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a29b5a0e-70b0-4653-a6e8-777b975815a2" />
+<img width="1920" height="1080" alt="CWTNote desktop app showing the empty note list and New Note button" src="https://github.com/user-attachments/assets/a29b5a0e-70b0-4653-a6e8-777b975815a2" />
 
 ## Why not Obsidian / Joplin / Logseq?
 
